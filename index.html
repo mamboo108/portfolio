@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antony George Mampilly | Portfolio</title>
+    <meta name="description" content="Portfolio of Antony George Mampilly, a Computer Science & Business Systems student at Govt. Model Engineering College, Kochi. Specializing in software development, AI systems, and Business Analytics.">
+    <meta name="keywords" content="Antony George Mampilly, Antony George, Portfolio, CSBS, Model Engineering College, MEC Kochi, Business Analytics, RAG, Web Developer, Python, Machine Learning">
+    <meta name="author" content="Antony George Mampilly">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Antony George Mampilly | Portfolio">
+    <meta property="og:description" content="Portfolio of Antony George Mampilly, showcasing projects in AI/RAG, Business Analytics, and Web Development.">
+    <meta property="og:url" content="https://github.com/mamboo108">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- JSON-LD SEO Structured Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Antony George Mampilly",
+      "jobTitle": "Student & Software Developer",
+      "url": "https://github.com/mamboo108",
+      "sameAs": [
+        "https://www.linkedin.com/in/antony-george-mampilly-831996292",
+        "https://github.com/mamboo108"
+      ],
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Govt. Model Engineering College, Kochi"
+      },
+      "knowsAbout": [
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "RAG Systems",
+        "Search Engine Optimisation",
+        "Business Analytics",
+        "Web Development"
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Background visual pattern -->
+    <div class="tech-grid-overlay"></div>
+    <div class="glow-orb" id="orb-1"></div>
+    <div class="glow-orb" id="orb-2"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="main-nav">
+        <div class="nav-container">
+            <a href="#hero" class="logo" id="nav-logo-link">
+                <span class="logo-symbol">&lt;</span>
+                <span class="logo-text">AGM</span>
+                <span class="logo-symbol">/&gt;</span>
+            </a>
+            
+            <!-- Mobile Menu Toggle Button -->
+            <button class="menu-toggle" id="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="nav-menu" id="nav-links-container">
+                <a href="#about" class="nav-link" id="link-about">About</a>
+                <a href="#skills" class="nav-link" id="link-skills">Skills</a>
+                <a href="#projects" class="nav-link" id="link-projects">Projects</a>
+                <a href="#experience" class="nav-link" id="link-experience">Experience</a>
+                <a href="#contact" class="nav-link" id="link-contact">Contact</a>
+                <a href="ANTONY%20GEORGE%20MAMPILLY%20-%20RESUME.pdf" class="btn btn-outline btn-sm resume-btn" download="ANTONY GEORGE MAMPILLY - RESUME" id="btn-resume-nav">
+                    <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                    </svg>
+                    Resume
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="content-wrapper">
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-content">
+                <div class="status-badge" id="hero-status">
+                    <span class="status-dot"></span>
+                    <span class="status-text">AVAILABLE FOR COLLABORATION</span>
+                </div>
+                
+                <h1 class="hero-title" id="hero-main-title">
+                    ANTONY GEORGE <span class="highlight-text">MAMPILLY</span>
+                </h1>
+                
+                <div class="typewriter-container" id="hero-typewriter">
+                    <span class="terminal-prompt">&gt;</span>
+                    <span class="typing-text"></span>
+                    <span class="cursor-blink">|</span>
+                </div>
+                
+                <p class="hero-description" id="hero-summary-desc">
+                    Pursuing a B.Tech in Computer Science and Business Systems at Govt. Model Engineering College, Kochi. Bridging the gap between software engineering and business intelligence with a strong interest in Business Analytics, AI systems, and search optimization.
+                </p>
+                
+                <div class="hero-actions" id="hero-call-to-actions">
+                    <a href="#projects" class="btn btn-primary" id="btn-hero-projects">
+                        View Projects
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-outline" id="btn-hero-contact">Get In Touch</a>
+                </div>
+
+                <div class="hero-socials" id="hero-social-links">
+                    <a href="https://github.com/mamboo108" target="_blank" aria-label="GitHub Profile" class="social-icon" id="hero-github">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/antony-george-mampilly-831996292" target="_blank" aria-label="LinkedIn Profile" class="social-icon" id="hero-linkedin">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="mailto:antonymampilly10@gmail.com" aria-label="Email Me" class="social-icon" id="hero-email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section container scroll-margin" id="about">
+            <h2 class="section-title">
+                <span class="section-num">01.</span> About Me
+            </h2>
+            
+            <div class="about-container">
+                <div class="about-info-card">
+                    <p class="about-bio">
+                        Hello! I am a passionate developer currently pursuing my <strong>B.Tech in Computer Science and Business Systems</strong> at <strong>Govt. Model Engineering College, Kochi</strong> (Class of 2027). 
+                    </p>
+                    <p class="about-bio">
+                        My curriculum is uniquely tailored to blend core technical competencies with business management principles. This has fueled my drive to build tools that not only have robust engineering foundations but also solve real business problems. I am particularly drawn to <strong>Business Analytics</strong>, data interpretation, and AI-driven business solutions.
+                    </p>
+                    <p class="about-bio text-highlight">
+                        Whether analyzing company dynamics through NLP, auditing search performance metrics for client portals, or training predictive models, I focus on turning complex datasets into clear, actionable business strategies.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section container scroll-margin" id="skills">
+            <h2 class="section-title">
+                <span class="section-num">02.</span> Core Capabilities
+            </h2>
+            
+            <p class="section-intro">
+                Here are the primary technical systems, frameworks, and analytics methodologies I utilize to design and optimize applications.
+            </p>
+
+            <div class="skills-showcase">
+                <div class="skills-category-column">
+                    <h3 class="category-title">
+                        <svg class="icon-svg category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                        Technology & Software Engineering
+                    </h3>
+                    <div class="skills-badge-list">
+                        <div class="skill-badge">Python</div>
+                        <div class="skill-badge">SQL (MySQL)</div>
+                        <div class="skill-badge">Java</div>
+                        <div class="skill-badge">Data Structures & Algorithms</div>
+                        <div class="skill-badge">Web Development (HTML5, CSS3, JS)</div>
+                        <div class="skill-badge">Flask & Node.js</div>
+                        <div class="skill-badge">LLM Integration & RAG Systems</div>
+                        <div class="skill-badge">Git / GitHub</div>
+                    </div>
+                </div>
+
+                <div class="skills-category-column">
+                    <h3 class="category-title">
+                        <svg class="icon-svg category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="20" x2="18" y2="10"></line>
+                            <line x1="12" y1="20" x2="12" y2="4"></line>
+                            <line x1="6" y1="20" x2="6" y2="14"></line>
+                        </svg>
+                        Analytics & Business Strategy
+                    </h3>
+                    <div class="skills-badge-list">
+                        <div class="skill-badge highlight">Business Analytics</div>
+                        <div class="skill-badge">Google Analytics & Tags</div>
+                        <div class="skill-badge">Search Engine Optimisation (SEO)</div>
+                        <div class="skill-badge">SEO Audit Platforms (Ahrefs, SEMrush)</div>
+                        <div class="skill-badge">Machine Learning (Predictive Modeling)</div>
+                        <div class="skill-badge">Digital Marketing Strategy</div>
+                        <div class="skill-badge">Data Analytics</div>
+                        <div class="skill-badge">Business Strategy</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section container scroll-margin" id="projects">
+            <h2 class="section-title">
+                <span class="section-num">03.</span> Featured Work
+            </h2>
+            <p class="section-intro">
+                A selection of systems I have built, displaying the intersection of automated intelligence, cybersecurity analysis, and metric auditing.
+            </p>
+
+            <div class="projects-grid" id="projects-grid-container">
+                <!-- Project 1: Revu -->
+                <div class="project-card" id="project-revu">
+                    <div class="project-header">
+                        <div class="project-type font-mono">RAG Platform &bull; NLP</div>
+                        <h3 class="project-title">Revu: Company Culture Analyzer</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>
+                            An AI-powered organizational culture analysis system using Retrieval-Augmented Generation (RAG). The platform aggregates employee reviews to answer workplace queries and deliver critical insights into company dynamics, sentiment, and core values.
+                        </p>
+                        <div class="project-tech-tags font-mono">
+                            <span>Flask</span>
+                            <span>Python</span>
+                            <span>Google Gemini API</span>
+                            <span>Sentence-Transformers</span>
+                            <span>ChromaDB</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/mamboo108/Revu" target="_blank" class="project-link" id="link-project-revu-github">
+                            <span>View Source</span>
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Quishy -->
+                <div class="project-card" id="project-quishy">
+                    <div class="project-header">
+                        <div class="project-type font-mono">Cybersecurity &bull; ML</div>
+                        <h3 class="project-title">Quishy: QR Phishing Detection</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>
+                            A multi-stage machine learning scanner built to analyze QR codes. Inspects physical QR markers and processes extracted URLs via a Random Forest Classifier to detect anomalies and flag malicious intents before user execution.
+                        </p>
+                        <div class="project-tech-tags font-mono">
+                            <span>Python</span>
+                            <span>Scikit-learn</span>
+                            <span>Random Forest</span>
+                            <span>Pandas</span>
+                            <span>Flask</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/mamboo108/Quishy" target="_blank" class="project-link" id="link-project-quishy-github">
+                            <span>View Source</span>
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3: SpiderWorks Dubai -->
+                <div class="project-card" id="project-seo-dubai">
+                    <div class="project-header">
+                        <div class="project-type font-mono">Analytics & SEO</div>
+                        <h3 class="project-title">SpiderWorks Dubai SEO Audit</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>
+                            Conducted keyword optimizations and structural page audits for the SpiderWorks Dubai regional portal. Restructured content hierarchy, verified metadata schema, and evaluated web metrics to enhance regional visibility and search performance.
+                        </p>
+                        <div class="project-tech-tags font-mono">
+                            <span>Google Analytics</span>
+                            <span>Google Search Console</span>
+                            <span>Ahrefs</span>
+                            <span>Screaming Frog</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <span class="project-link disabled" title="Commercial Campaign Data Protected">
+                            <span>Campaign Project</span>
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="section container scroll-margin" id="experience">
+            <h2 class="section-title">
+                <span class="section-num">04.</span> Professional Path
+            </h2>
+            
+            <div class="timeline-container" id="timeline-flow">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header-block">
+                            <span class="timeline-date font-mono">April 2026 - May 2026</span>
+                            <h3 class="timeline-role">SEO Intern</h3>
+                            <h4 class="timeline-company">SpiderWorks</h4>
+                        </div>
+                        <p class="timeline-desc">
+                            Conducted detailed technical audits for four major clients. Diagnosed crawling issues, resolved redirect chains, researched queries to target intent gaps, and evaluated campaign trends via Google Analytics to increase organic capture rates.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header-block">
+                            <span class="timeline-date font-mono">2025</span>
+                            <h3 class="timeline-role">Volunteers Head</h3>
+                            <h4 class="timeline-company">TEDxMEC</h4>
+                        </div>
+                        <p class="timeline-desc">
+                            Coordinated logistics and team deployments for volunteers during TEDxMEC 2025. Handled inter-department operations and task scheduling to ensure seamless operational flow.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header-block">
+                            <span class="timeline-date font-mono">Achievements & Certification</span>
+                            <h3 class="timeline-role">Continuous Learning</h3>
+                            <h4 class="timeline-company">Key Milestones</h4>
+                        </div>
+                        <ul class="timeline-bullets">
+                            <li>Completed HP Life course: <strong>AI for Beginners</strong>.</li>
+                            <li>Completed Coursera course: <strong>Introduction to Data Analytics</strong>.</li>
+                            <li>Attended specialized <strong>Electric & Hybrid Vehicles Workshop</strong> at Tryst'24 IIT Delhi.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section container scroll-margin" id="contact">
+            <h2 class="section-title">
+                <span class="section-num">05.</span> Get In Touch
+            </h2>
+            <p class="section-intro">
+                Have a proposal, project, or want to discuss business opportunities? Drop a message here, and I'll get back to you shortly.
+            </p>
+
+            <div class="contact-layout">
+                <div class="contact-card-form" id="contact-form-panel">
+                    <form id="portfolio-contact-form" class="clean-contact-form">
+                        <div class="form-group">
+                            <label for="form-name" class="form-label">Full Name</label>
+                            <input type="text" id="form-name" class="form-input" placeholder="Your Name" required autocomplete="name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="form-email" class="form-label">Email Address</label>
+                            <input type="email" id="form-email" class="form-input" placeholder="your@email.com" required autocomplete="email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="form-message" class="form-label">Your Message</label>
+                            <textarea id="form-message" class="form-textarea" placeholder="How can I help you?" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                            Send Message
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                    </form>
+                    
+                    <!-- Clean notification banner on submit -->
+                    <div class="form-success-banner" id="form-success-msg" aria-live="polite">
+                        <div class="success-icon">✓</div>
+                        <div class="success-content">
+                            <h4>Message Dispatched</h4>
+                            <p>Thank you for reaching out! I will review your message and reply via email shortly.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-info-block" id="direct-contact-details">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <h4>Direct Email</h4>
+                            <a href="mailto:antonymampilly10@gmail.com" id="contact-email-link">antonymampilly10@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <h4>LinkedIn Connection</h4>
+                            <a href="https://www.linkedin.com/in/antony-george-mampilly-831996292" target="_blank" id="contact-linkedin-link">Antony George Mampilly</a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                        </div>
+                        <div class="info-text">
+                            <h4>GitHub Profile</h4>
+                            <a href="https://github.com/mamboo108" target="_blank" id="contact-github-link">github.com/mamboo108</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="site-footer">
+        <div class="footer-container">
+            <p class="copyright">&copy; 2026 Antony George Mampilly. All rights reserved.</p>
+            <p class="tech-stack font-mono">Built using HTML5 &bull; Vanilla CSS3 &bull; ES6 JS</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
